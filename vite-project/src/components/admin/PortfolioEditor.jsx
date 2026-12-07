@@ -40,7 +40,7 @@ const sections = {
       },
       { name: "github", label: "GitHub URL", type: "url", max: 2000 },
       { name: "linkedin", label: "LinkedIn URL", type: "url", max: 2000 },
-      { name: "instagram", label: "Instagram URL", type: "url", max: 2000 },
+      { name: "upwork", label: "Upwork profile URL", type: "url", max: 2000 },
     ],
   },
 };

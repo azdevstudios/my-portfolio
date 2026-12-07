@@ -19,7 +19,7 @@ const sections = {
     description: 1000,
     biography: 6000,
   },
-  settings: { whatsapp: 20, github: 2000, linkedin: 2000, instagram: 2000 },
+  settings: { whatsapp: 20, github: 2000, linkedin: 2000, upwork: 2000 },
 };
 
 function publicProfile(document) {
